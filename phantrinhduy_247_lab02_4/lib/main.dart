@@ -94,7 +94,6 @@ class RegisterPageState extends State<RegisterPage> {
   }
 }
 
-// 🔥 CUSTOM TEXT FIELD (PHẦN QUAN TRỌNG NHẤT)
 class CustomTextField extends StatelessWidget {
   final String label;
   final TextInputType? keyboardType;
